@@ -14,7 +14,7 @@ A simple, beginner-friendly desktop app built with Python and Tkinter to calcula
 * Includes a simpler terminal-only version (`discount_calculator.py`) for practicing basic Python input and output
 
 ## What You Need
-* **Python 3.13 installed on your computer
+* Python 3.13 installed on your computer
 * **Tkinter** (this already comes built-in with Python, so no extra downloads are needed)
 
 ## How to Download
