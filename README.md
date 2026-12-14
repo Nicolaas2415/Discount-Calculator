@@ -19,7 +19,7 @@ A simple, beginner-friendly desktop app built with Python and Tkinter to calcula
 
 ## How to Download
 1. Download the "discount_calculator_app.py" files to your computer.
-2. Extract (unzip) the folder anywhere on your computer.
+2. Put the file in the folder anywhere on your computer.
 
 ## How to Run It
 You can open `discount_calculator_app.py` in **Python IDLE** and press **`F5`**, or run it from your terminal:
